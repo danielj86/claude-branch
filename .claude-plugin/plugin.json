@@ -1,7 +1,7 @@
 {
   "name": "claude-branch",
-  "description": "Fork your current Claude Code session into a new Terminal window",
-  "version": "1.0.0",
+  "description": "Fork your current Claude Code session into a new terminal window (macOS and Linux)",
+  "version": "1.1.0",
   "author": {
     "name": "Daniel Jaffe"
   },
